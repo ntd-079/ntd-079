@@ -10,6 +10,9 @@ Crafting clean, responsive interfaces and turning practical ideas into working w
   <a href="https://natthida-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-4E7A5B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://github.com/ntd-079?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
   <a href="https://www.linkedin.com/in/natthida-kueaprajong-082a3b456">
     <img src="https://img.shields.io/badge/LinkedIn-2D4059?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -26,9 +29,9 @@ Crafting clean, responsive interfaces and turning practical ideas into working w
 
 I'm a third-year **Computer Engineering** student at **KMITL Prince of Chumphon Campus**, passionate about building thoughtful, easy-to-use web applications from UI layout to database integration.
 
-- 🎯 Focused on **Frontend Development** with React, Next.js, and TypeScript
-- 🛠️ Currently sharpening my skills by building real-world apps for my campus community
-- 🔍 Open to **Frontend Developer internships / co-op** in Bangkok & metropolitan area (Apr – Nov 2027)
+★  Focused on **Frontend Development** with React, Next.js, and TypeScript
+★  Currently sharpening my skills by building real-world apps for my campus community
+★  Open to **Frontend Developer internships / co-op** in Bangkok & metropolitan area (Apr – Nov 2027)
 
 ---
 
@@ -53,22 +56,25 @@ I'm a third-year **Computer Engineering** student at **KMITL Prince of Chumphon 
 
 ---
 
-### ✨ Featured Projects
+### ₊ ⊹ Featured Projects
 
 - **DormHub**  
-  `Next.js` · `Node.js` · `PostgreSQL` · `Supabase` · `Docker`  
-  A bilingual (TH/EN) full-stack web application helping KMITL Prince of Chumphon students search, compare, and request dorm bookings, complete with multi-criteria filtering, Google Maps integration, and landlord KPI dashboards.
+  `html` · `css` · `JavaScripts` · `PostgreSQL` · `Docker`  
+  A bilingual (TH/EN) full-stack web application helping KMITL Prince of Chumphon students search, compare, and request dorm bookings, complete with multi-criteria filtering, Google Maps integration, and landlord KPI dashboards.  
+  [GitHub Repo →](https://github.com/ntd-079/ชื่อ-repo-dormhub)
 
-- **AUNDA Portfolio**  
+- **Natthida Portfolio**  
   `Next.js` · `React` · `TypeScript` · `Tailwind CSS`  
-  My interactive personal portfolio designed with a light Cozy Console / Modern Game Boy aesthetic. [Visit site →](https://natthida-portfolio.vercel.app/)
+  My interactive personal portfolio designed with a light Cozy Console / Modern Game Boy aesthetic.  
+  [Visit site →](https://natthida-portfolio.vercel.app/) · [GitHub Repo →](https://github.com/ntd-079/ชื่อ-repo-portfolio)
 
 - **Class Fund Management System** *(In Progress)*  
   `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `PostgreSQL`  
-  A responsive class treasury web app built to track income, expenses, payment slips, and individual payment statuses transparently for ~44 classmates.
+  A responsive class treasury web app built to track income, expenses, payment slips, and individual payment statuses transparently for ~44 classmates.  
+  [GitHub Repo →](https://github.com/ntd-079/ชื่อ-repo-class-fund)
 
 ---
 
 <div align="center">
-  <sub>🎮 Thanks for dropping by — feel free to explore and connect! 🎮</sub>
+  <sub>⁠♡ Thanks for dropping by — feel free to explore and connect! ⁠♡</sub>
 </div>
