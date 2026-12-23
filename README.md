@@ -10,9 +10,6 @@ Crafting clean, responsive interfaces and turning practical ideas into working w
   <a href="https://natthida-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-4E7A5B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://github.com/ntd-079?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
   <a href="https://www.linkedin.com/in/natthida-kueaprajong-082a3b456">
     <img src="https://img.shields.io/badge/LinkedIn-2D4059?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -25,7 +22,7 @@ Crafting clean, responsive interfaces and turning practical ideas into working w
 
 ---
 
-### 👋 About me
+### About me
 
 I'm a third-year **Computer Engineering** student at **KMITL Prince of Chumphon Campus**, passionate about building thoughtful, easy-to-use web applications from UI layout to database integration.
 
@@ -35,7 +32,7 @@ I'm a third-year **Computer Engineering** student at **KMITL Prince of Chumphon 
 
 ---
 
-### 🧰 Tech Stack
+### Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
@@ -56,7 +53,7 @@ I'm a third-year **Computer Engineering** student at **KMITL Prince of Chumphon 
 
 ---
 
-### ₊ ⊹ Featured Projects
+### Featured Projects
 
 - **DormHub**  
   `html` · `css` · `JavaScripts` · `PostgreSQL` · `Docker`  
