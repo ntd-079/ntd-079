@@ -25,8 +25,7 @@ Building cozy, responsive websites and learning a little more with every project
 
 ### 🤍 A little about me
 
-I'm a third-year Computer Engineering student at KMITL Prince of Chumphon Campus. I enjoy building interactive, responsive web applications and turning everyday ideas into something useful.
-
+I'm a third-year Computer Engineering student at KMITL Prince of Chumphon Campus. I like building easy-to-use web apps that solve real everyday problems, usually with a clean, comfortable design and a playful touch.
 - Interested in Web, Frontend & Full Stack Development
 - Learning through hands-on projects and real-world APIs
 - Looking for a Web / Frontend / Full Stack Developer internship
