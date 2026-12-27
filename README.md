@@ -3,7 +3,6 @@
 <!-- Header -->
 <h1>Hi, I'm Natthida</h1>
 <p><strong>Computer Engineering Student · Aspiring Web & Frontend Developer</strong></p>
-<p><em>Building cozy, responsive websites and learning a little more with every project</em></p>
 
 <!-- Links (เขียนติดกันเพื่อไม่ให้มีขีดเส้นใต้ _ โผล่ระหว่างปุ่ม) -->
 <p>
