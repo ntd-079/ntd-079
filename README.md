@@ -46,7 +46,7 @@
 
 <!-- Banner / Image (สามารถอัปโหลดภาพ Banner ของคุณเองมาใส่ตรงนี้ได้) -->
 <p>
-  <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" width="480" style="border-radius: 8px;" alt="Coding Banner" />
+  <img src="[https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" width="480" style="border-radius: 8px;" alt="Coding Banner](https://i.pinimg.com/736x/83/a2/5e/83a25eb3e0f24767b4995c3e706a4c50.jpg)" />
 </p>
 
 
@@ -55,19 +55,19 @@
 
 ---
 
-### 💼 Featured Projects
+###  Featured Projects
 
-#### 🏠 [DormHub](https://github.com/ntd-079/YOUR_DORMHUB_REPO)
+####  [DormHub](https://github.com/ntd-079/YOUR_DORMHUB_REPO)
 > **Next.js · Node.js · PostgreSQL · Docker · Google Maps API**
 >
 > A bilingual (TH/EN) dormitory search and booking platform for KMITL Prince of Chumphon students. Features advanced search filters, booking tracking, and a landlord KPI dashboard.
 
-#### 💰 [Class Fund Management System](https://github.com/ntd-079/YOUR_CLASSFUND_REPO)
+####  [Class Fund Management System](https://github.com/ntd-079/YOUR_CLASSFUND_REPO)
 > **Next.js · React · TypeScript · Tailwind CSS · Supabase · Google Apps Script**
 >
 > A web application for tracking class income and expenses, featuring payment slip uploads, per-student payment tracking, Excel import/export, and automated sync via Google Forms.
 
-#### 🎮 [Personal Portfolio](https://natthida-portfolio.vercel.app/)
+####  [Personal Portfolio](https://natthida-portfolio.vercel.app/)
 > **Next.js · React · TypeScript · Tailwind CSS · JavaScript**
 >
 > An interactive, game-inspired personal portfolio website designed to showcase frontend projects, responsive UI design, and technical skills.
