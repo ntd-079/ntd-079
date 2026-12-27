@@ -3,10 +3,11 @@
 <h3>Hi, I'm Natthida (AUNDA)</h3>
 
 <p>
-  <strong>Computer Engineering Student · Class Treasurer · Web Developer</strong>
+  <strong>Computer Engineering Student</strong><br/>
+  <em>Looking for a Web / Frontend / Full Stack Developer internship</em>
 </p>
 
-<!-- แถวไอคอนสกิลเรียงกันล้วนๆ (ใช้ Devicon SVG เพื่อให้คมชัดและโหลดไว) -->
+<!-- แถวไอคอนสกิลเรียงกันล้วนๆ -->
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" /> 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" /> 
@@ -24,31 +25,21 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" />
 </p>
 
-<!-- รูป GIF / ภาพตรงกลาง (เปลี่ยน YOUR_IMAGE_URL เป็นรูปหรือ GIF ของคุณเองได้) -->
+<!-- รูป GIF / ภาพตรงกลาง (เปลี่ยนเป็นรูปหรือ GIF ของคุณเองได้) -->
 <p>
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="AUNDA coding" />
 </p>
 
-<!-- แถวไอคอนลิงก์ติดต่อ -->
+<!-- แถบ Contact แบบเดิม -->
 <p>
-  <a href="https://natthida-portfolio.vercel.app/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="28" height="28" alt="Portfolio" />
-  </a>   
-  <a href="https://linkedin.com/in/natthida-kueaprajong-082a3b456" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" height="28" alt="LinkedIn" />
-  </a>   
-  <a href="mailto:natthida45869@gmail.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="28" height="28" alt="Email" />
-  </a>
+<a href="https://natthida-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-4B7B58?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://github.com/ntd-079?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/REPOSITORIES-2D4059?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a> <a href="https://linkedin.com/in/natthida-kueaprajong-082a3b456" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:natthida45869@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA5455?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <sub>
   <strong>Built:</strong>
-  <a href="https://natthida-portfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://github.com/ntd-079/YOUR_ENGORDIE_REPO">EngorDie</a> ·
-  <a href="https://github.com/ntd-079/YOUR_CLASSFUND_REPO">Class Fund</a> ·
   <a href="https://github.com/ntd-079/YOUR_DORMHUB_REPO">DormHub</a> ·
-  <a href="https://github.com/ntd-079/YOUR_PARCEL_REPO">Parcel Sorter</a>
+  <a href="https://github.com/ntd-079/YOUR_CLASSFUND_REPO">Class Fund</a> ·
+  <a href="https://natthida-portfolio.vercel.app/">Portfolio</a> 
 </sub>
 
 </div>
