@@ -4,6 +4,22 @@
 
 <p><strong>Computer Engineering Student @ KMITL Prince of Chumphon</strong></p>
 
+<!-- Social Links Row -->
+<p>
+  <a href="https://natthida-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-4B7B58?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a> 
+  <a href="https://github.com/ntd-079" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a> 
+  <a href="https://linkedin.com/in/natthida-kueaprajong-082a3b456" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a> 
+  <a href="mailto:natthida45869@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA5455?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
 <p>
   I'm a Computer Engineering student at KMITL Prince of Chumphon Campus. I enjoy turning everyday problems into useful, responsive websites with code and learning how the frontend and backend work together.
 </p>
@@ -33,21 +49,7 @@
   <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" width="480" style="border-radius: 8px;" alt="Coding Banner" />
 </p>
 
-<!-- Social Links Row -->
-<p>
-  <a href="https://natthida-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-4B7B58?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a> 
-  <a href="https://github.com/ntd-079" target="_blank">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a> 
-  <a href="https://linkedin.com/in/natthida-kueaprajong-082a3b456" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a> 
-  <a href="mailto:natthida45869@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA5455?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+
 
 </div>
 
