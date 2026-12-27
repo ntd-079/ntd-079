@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E8F3D6&height=130§ion=header&text=Hi,%20I'm%20Natthida%20(Aunda)%20%F0%9F%91%8B&fontSize=34&fontColor=2D4059&fontAlignY=45&desc=Computer%20Engineering%20Student%20@%20KMITL%20Prince%20of%20Chumphon&descSize=16&descColor=4B7B58&descAlignY=75" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E8F3D6&height=130§ion=header&text=Hi,%20I'm%20Natthida%20%20%F0%9F%91%8B&fontSize=34&fontColor=2D4059&fontAlignY=45&desc=Computer%20Engineering%20Student%20@%20KMITL%20Prince%20of%20Chumphon&descSize=16&descColor=4B7B58&descAlignY=75" width="100%" alt="Header" />
 
 <br/>
 <br/>
