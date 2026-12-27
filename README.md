@@ -4,6 +4,8 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E8F3D6&height=130§ion=header&text=Hi,%20I'm%20Natthida%20(Aunda)%20%F0%9F%91%8B&fontSize=34&fontColor=2D4059&fontAlignY=45&desc=Computer%20Engineering%20Student%20@%20KMITL%20Prince%20of%20Chumphon&descSize=16&descColor=4B7B58&descAlignY=75" width="100%" alt="Header" />
 
 <br/>
+<br/>
+<br/>
 
 <!-- แถบปุ่มติดต่อ -->
 <p>
@@ -16,7 +18,7 @@
 <table>
   <tr>
     <td width="100%">
-      <h3>👤 ABOUT ME</h3>
+      <h3> ABOUT ME</h3>
       <p>
         <strong>3rd-year Computer Engineering Student @ KMITL Prince of Chumphon Campus (GPA 3.87)</strong> · Class Treasurer<br/>
         I'm a Computer Engineering student at KMITL Prince of Chumphon Campus. I enjoy turning everyday problems into useful, responsive websites with code and learning how the frontend and backend work together.
@@ -31,7 +33,7 @@
 <table>
   <tr>
     <td width="100%">
-      <h3>💻 TECH STACK</h3>
+      <h3> TECH STACK</h3>
       <p>
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -58,20 +60,20 @@
 <table>
   <tr>
     <td width="100%">
-      <h3>📁 PROJECTS</h3>
+      <h3> PROJECTS</h3>
       <ul>
         <li>
-          <strong><a href="https://github.com/ntd-079/YOUR_DORMHUB_REPO">🏠 DormHub</a></strong> — A bilingual (TH/EN) dormitory search and booking platform for KMITL Prince of Chumphon students featuring filters, Google Maps API, booking tracking, and a landlord KPI dashboard.
+          <strong><a href="https://github.com/ntd-079/YOUR_DORMHUB_REPO"> DormHub</a></strong> — A bilingual (TH/EN) dormitory search and booking platform for KMITL Prince of Chumphon students featuring filters, Google Maps API, booking tracking, and a landlord KPI dashboard.
           <br/><code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Docker</code>
         </li>
         <br/>
         <li>
-          <strong><a href="https://github.com/ntd-079/YOUR_CLASSFUND_REPO">💰 Class Fund Management System</a></strong> — A web application for tracking class income and expenses, featuring payment slip uploads, per-student payment tracking, Excel import/export, and automated sync via Google Forms.
+          <strong><a href="https://github.com/ntd-079/YOUR_CLASSFUND_REPO"> Class Fund Management System</a></strong> — A web application for tracking class income and expenses, featuring payment slip uploads, per-student payment tracking, Excel import/export, and automated sync via Google Forms.
           <br/><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code>
         </li>
         <br/>
         <li>
-          <strong><a href="https://natthida-portfolio.vercel.app/">🎮 Personal Portfolio</a></strong> — An interactive, game-inspired personal portfolio website designed to showcase frontend projects, responsive UI design, and technical skills.
+          <strong><a href="https://natthida-portfolio.vercel.app/"> Personal Portfolio</a></strong> — An interactive, game-inspired personal portfolio website designed to showcase frontend projects, responsive UI design, and technical skills.
           <br/><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code>
         </li>
       </ul>
