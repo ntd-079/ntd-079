@@ -13,16 +13,16 @@
 <!-- Navigation / Links Badges -->
 <p>
   <a href="https://natthida-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-4B7B58?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-4B7B58?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/ntd-079?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
   <a href="https://linkedin.com/in/natthida-kueaprajong-082a3b456" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-2B4C6F?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-2B4C6F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:natthida45869@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-D94F4F?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL-D94F4F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
